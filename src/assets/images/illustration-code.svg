@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" font-family="Courier New, monospace">
+<rect width="1000" height="800" fill="#14123A"></rect>
+<circle cx="760" cy="200" r="320" fill="#2A2366"></circle>
+<circle cx="760" cy="200" r="180" fill="#3A2F8A"></circle>
+<path d="M140 620 L 860 620 L 920 700 L 80 700 Z" fill="#0B0A22"></path>
+<rect x="160" y="150" width="680" height="470" rx="18" fill="#0F0D2A" stroke="#3A3580" stroke-width="4"></rect>
+<rect x="160" y="150" width="140" height="470" rx="18" fill="#141235"></rect>
+<g fill="#5E59A0" font-size="15" font-family="Helvetica, Arial, sans-serif"><text x="184" y="200">src</text><text x="200" y="232">api</text><text x="200" y="264">views</text><text x="200" y="296">store</text><text x="184" y="328">tests</text></g>
+<g font-size="18">
+<text x="330" y="200" fill="#B9A6FF">export async function</text><text x="568" y="200" fill="#7EE2B8">getOrders</text><text x="672" y="200" fill="#C9C3E6">() {</text>
+<text x="360" y="236" fill="#B9A6FF">const</text><text x="424" y="236" fill="#FFFFFF">res</text><text x="466" y="236" fill="#C9C3E6">= await</text><text x="560" y="236" fill="#7EE2B8">api.get</text><text x="644" y="236" fill="#FFB38A">('/orders')</text>
+<text x="360" y="272" fill="#B9A6FF">return</text><text x="436" y="272" fill="#FFFFFF">res.data</text>
+<text x="330" y="308" fill="#C9C3E6">}</text>
+<text x="330" y="360" fill="#5E59A0">// Priorités du sprint</text>
+<text x="330" y="396" fill="#B9A6FF">const</text><text x="394" y="396" fill="#FFFFFF">backlog</text><text x="484" y="396" fill="#C9C3E6">= [</text>
+<text x="360" y="432" fill="#FFB38A">'facturation'</text><text x="510" y="432" fill="#C9C3E6">,</text>
+<text x="360" y="468" fill="#FFB38A">'relances clients'</text><text x="566" y="468" fill="#C9C3E6">,</text>
+<text x="360" y="504" fill="#FFB38A">'export PDF'</text>
+<text x="330" y="540" fill="#C9C3E6">]</text>
+</g>
+<rect x="330" y="560" width="12" height="24" fill="#6A45F0"></rect>
+</svg>

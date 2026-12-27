@@ -1,0 +1,30 @@
+$violet: #6A45F0;
+$violet-ink: #5533D6;
+$lavande: #EFEAFD;
+$lavande-2: #E2D9FB;
+$lavande-claire: #B9A6FF;
+$encre: #1A1838;
+$nuit: #14123A;
+$nuit-profonde: #110E2B;
+$fond: #FAF8F5;
+$texte-2: #45425C;
+$texte-3: #3A3852;
+$muet: #5E5B72;
+$bordure: #E1DCEA;
+$bordure-2: #ECE8F3;
+$separateur: #F0EDF5;
+$champ: #F6F4FA;
+$erreur: #C0262D;
+$erreur-texte: #B0222A;
+$succes: #1F9D63;
+
+$font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+$font-script: 'Mrs Saint Delafield', 'Brush Script MT', cursive;
+
+$ease: cubic-bezier(.2, .7, .1, 1);
+$ombre-carte: 0 1px 0 rgba(20, 18, 58, .04), 0 18px 40px -24px rgba(20, 18, 58, .18);
+$ombre-survol: 0 1px 0 rgba(20, 18, 58, .04), 0 28px 50px -24px rgba(85, 51, 214, .35);
+
+$bp-tablette: 1100px;
+$bp-mobile: 760px;

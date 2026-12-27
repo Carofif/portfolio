@@ -1,0 +1,432 @@
+@use 'variables' as *;
+
+@use 'bulma/sass/utilities' with (
+  $primary: $violet,
+  $link: $violet-ink,
+  $dark: $nuit,
+  $danger: $erreur,
+  $success: $succes,
+  $text: $encre,
+  $family-primary: $font-sans,
+  $radius: 12px,
+  $radius-large: 20px
+);
+@use 'bulma/sass/utilities/initial-variables' as iv;
+@use 'bulma/sass/themes/light';
+@use 'bulma/sass/themes/setup';
+@use 'bulma/sass/base/minireset';
+@use 'bulma/sass/base/generic';
+@use 'bulma/sass/base/animations';
+@use 'bulma/sass/elements/notification';
+@use 'bulma/sass/form/shared';
+@use 'bulma/sass/form/input-textarea';
+@use 'bulma/sass/form/select';
+@use 'bulma/sass/form/tools';
+@use 'bulma/sass/components/modal';
+@use 'buefy/src/scss/utils/all';
+@use 'buefy/src/scss/components/form' as b-form;
+@use 'buefy/src/scss/components/select' as b-select;
+@use 'buefy/src/scss/components/modal' as b-modal;
+@use 'buefy/src/scss/components/notification' as b-notification;
+
+#{iv.$variables-host} {
+  @include light.light-theme;
+  @include setup.setup-theme;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: $fond;
+}
+
+body {
+  margin: 0;
+  background: $fond;
+  color: $encre;
+  font-family: $font-sans;
+  -webkit-font-smoothing: antialiased;
+}
+
+p { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; color: inherit; }
+
+a { color: $encre; }
+a:hover { color: $violet-ink; }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid $violet;
+  outline-offset: 3px;
+}
+
+section[id] { scroll-margin-top: 88px; }
+
+.wrap {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding-inline: clamp(20px, 4vw, 48px);
+}
+
+.g12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+.serif {
+  font-family: $font-serif;
+  font-weight: 400;
+  letter-spacing: -.02em;
+}
+
+.script {
+  font-family: $font-script;
+  font-weight: 400;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: $violet-ink;
+}
+
+.vi { color: $violet; }
+.mute { color: $muet; }
+.italique { font-style: italic; }
+
+.titre-section {
+  margin: 0;
+  font-size: clamp(38px, 3.8vw, 56px);
+  line-height: 1.05;
+}
+
+.texte {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: $texte-2;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: $nuit;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  border: 1.5px solid $nuit;
+  cursor: pointer;
+  transition: background .25s, border-color .25s, color .25s, transform .2s, box-shadow .25s;
+
+  &:hover {
+    background: $violet-ink;
+    border-color: $violet-ink;
+    color: #FFFFFF;
+    box-shadow: 0 10px 24px -10px rgba(85, 51, 214, .55);
+  }
+
+  &:active { transform: translateY(1px); }
+
+  .ar {
+    display: inline-flex;
+    transition: transform .3s $ease;
+  }
+
+  &:hover .ar { transform: translateX(4px); }
+
+  &[disabled] {
+    opacity: .5;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+}
+
+.btn-o {
+  background: transparent;
+  color: $nuit;
+
+  &:hover {
+    background: $nuit;
+    border-color: $nuit;
+    color: #FFFFFF;
+    box-shadow: none;
+  }
+}
+
+.btn-s {
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 14px;
+  border-radius: 12px;
+}
+
+.btn-l {
+  background: #FFFFFF;
+  color: $nuit;
+  border-color: #FFFFFF;
+
+  &:hover {
+    background: $lavande-2;
+    border-color: $lavande-2;
+    color: $nuit;
+    box-shadow: none;
+  }
+}
+
+.lien-fleche {
+  align-self: flex-start;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  color: $violet-ink;
+  text-underline-offset: 6px;
+}
+
+.ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: $lavande;
+  color: $violet-ink;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.carte {
+  background: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: $ombre-carte;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: $lavande;
+  color: $violet-ink;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.soc {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: $nuit;
+  border: 1px solid $bordure;
+  background: #FFFFFF;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s;
+
+  &:hover {
+    background: $nuit;
+    color: #FFFFFF;
+    border-color: $nuit;
+  }
+}
+
+.filtre {
+  font-family: inherit;
+  font-size: 14px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid $bordure;
+  background: #FFFFFF;
+  color: $texte-3;
+  cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s;
+
+  &:hover {
+    border-color: $violet;
+    color: $violet-ink;
+  }
+
+  &.actif,
+  &.actif:hover {
+    background: $nuit;
+    border-color: $nuit;
+    color: #FFFFFF;
+  }
+}
+
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bandeau-sombre {
+  position: relative;
+  overflow: hidden;
+  background: $nuit-profonde;
+  color: #FFFFFF;
+
+  &::before {
+    content: '';
+    position: absolute;
+    right: -10%;
+    top: -60%;
+    width: 60%;
+    height: 220%;
+    background: radial-gradient(closest-side, rgba(106, 69, 240, .5), transparent);
+    pointer-events: none;
+  }
+
+  > * { position: relative; }
+}
+
+.rise { animation: rise .8s $ease both; }
+.d1 { animation-delay: .08s; }
+.d2 { animation-delay: .18s; }
+.d3 { animation-delay: .3s; }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: $bp-tablette) {
+  .t-full { grid-column: 1 / -1 !important; }
+  .t-hide { display: none !important; }
+}
+
+@media (max-width: $bp-mobile) {
+  .g12 > * {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .m-gap { row-gap: 28px; }
+  .m-hide { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+// Impression / « Enregistrer en PDF » : le portfolio tient lieu de CV
+.impression-seule { display: none; }
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    font-size: 12px;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .ecran-seul,
+  header.entete,
+  .sociaux,
+  .pied,
+  .bandeau-sombre,
+  main img,
+  .btn,
+  .lien-fleche,
+  .halo,
+  button { display: none !important; }
+
+  .impression-seule { display: block !important; }
+
+  main section {
+    padding-top: 18px !important;
+    padding-bottom: 18px !important;
+    min-height: 0 !important;
+  }
+
+  h1, h2, h3, .eyebrow { break-after: avoid; }
+
+  .carte, article, li, figure, dl > div { break-inside: avoid; }
+
+  .carte { box-shadow: none !important; border: 1px solid $bordure; }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  .coordonnees {
+    margin: 4px 0 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: $texte-2;
+  }
+
+  .nom-imprime {
+    margin: 0 0 6px;
+    font-size: 30px;
+    color: $encre;
+  }
+
+  .projets-imprimes {
+    display: grid !important;
+    list-style: none;
+    margin: 20px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 24px;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-left: 10px;
+      border-left: 3px solid $violet;
+    }
+
+    .role-imprime,
+    .tags-imprimes {
+      color: $muet;
+      font-size: 11px;
+    }
+  }
+}

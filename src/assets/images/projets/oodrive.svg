@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="900" fill="#FAF8F5"/>
+<circle cx="1330" cy="180" r="420" fill="#EFEAFD"/>
+<path d="M960 750 V410 A260 260 0 0 1 1480 410 V750 Z" fill="#14123A"/>
+<g transform="translate(1220 450)">
+    <rect x="-150" y="-150" width="300" height="300" rx="22" fill="#FAF8F5"/>
+    <rect x="-105" y="-105" width="150" height="12" rx="6" fill="#E2D9FB"/>
+    <rect x="-105" y="-75" width="210" height="12" rx="6" fill="#E2D9FB"/>
+    <rect x="-105" y="-45" width="180" height="12" rx="6" fill="#E2D9FB"/>
+    <path d="M-100 70 C -70 0, -40 120, -10 50 S 40 30, 60 70 S 100 60, 110 40" fill="none" stroke="#6A45F0" stroke-width="8" stroke-linecap="round"/>
+    <rect x="-105" y="95" width="210" height="3" fill="#14123A"/></g>
+<text x="120" y="230" font-size="28" font-weight="700" letter-spacing="4" fill="#6A45F0">SIGNATURE ÉLECTRONIQUE</text>
+<text x="116" y="350" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#14123A">Intégration</text>
+<text x="116" y="454" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#14123A">Oodrive</text>
+<rect x="120" y="504" width="80" height="6" rx="3" fill="#6A45F0"/>
+<rect x="120" y="690" width="163" height="52" rx="26" fill="#fff" stroke="#E2D9FB" stroke-width="2"/><text x="201.5" y="724" text-anchor="middle" font-size="24" fill="#14123A">C# / .NET</text><rect x="297" y="690" width="148" height="52" rx="26" fill="#fff" stroke="#E2D9FB" stroke-width="2"/><text x="371" y="724" text-anchor="middle" font-size="24" fill="#14123A">API REST</text>
+<text x="120" y="830" font-size="22" fill="#5E5B72">Illustration · Carolle Bonou</text>
+</svg>

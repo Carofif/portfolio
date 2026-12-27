@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="900" fill="#FAF8F5"/>
+<circle cx="1330" cy="180" r="420" fill="#EFEAFD"/>
+<path d="M960 750 V410 A260 260 0 0 1 1480 410 V750 Z" fill="#14123A"/>
+<g transform="translate(1220 450)">
+    <rect x="-170" y="-130" width="340" height="260" rx="20" fill="#FAF8F5"/>
+    <rect x="-170" y="-130" width="340" height="44" rx="20" fill="#E2D9FB"/>
+    <circle cx="-140" cy="-108" r="7" fill="#6A45F0"/><circle cx="-118" cy="-108" r="7" fill="#B9A6FF"/>
+    <rect x="-140" y="-60" width="80" height="160" rx="10" fill="#EFEAFD"/>
+    <rect x="-40" y="-60" width="180" height="70" rx="10" fill="#fff" stroke="#E2D9FB" stroke-width="4"/>
+    <rect x="-40" y="30" width="85" height="70" rx="10" fill="#6A45F0"/>
+    <rect x="55" y="30" width="85" height="70" rx="10" fill="#fff" stroke="#E2D9FB" stroke-width="4"/></g>
+<text x="120" y="230" font-size="28" font-weight="700" letter-spacing="4" fill="#6A45F0">FRONT-END VUE 3</text>
+<text x="116" y="350" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#14123A">Portail</text>
+<text x="116" y="454" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#14123A">fournisseur</text>
+<rect x="120" y="504" width="80" height="6" rx="3" fill="#6A45F0"/>
+<rect x="120" y="690" width="148" height="52" rx="26" fill="#fff" stroke="#E2D9FB" stroke-width="2"/><text x="194" y="724" text-anchor="middle" font-size="24" fill="#14123A">Vue.js 3</text><rect x="282" y="690" width="103" height="52" rx="26" fill="#fff" stroke="#E2D9FB" stroke-width="2"/><text x="333.5" y="724" text-anchor="middle" font-size="24" fill="#14123A">Pinia</text><rect x="399" y="690" width="178" height="52" rx="26" fill="#fff" stroke="#E2D9FB" stroke-width="2"/><text x="488" y="724" text-anchor="middle" font-size="24" fill="#14123A">TypeScript</text>
+<text x="120" y="830" font-size="22" fill="#5E5B72">Illustration · Carolle Bonou</text>
+</svg>

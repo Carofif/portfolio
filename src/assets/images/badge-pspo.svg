@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" font-family="Helvetica, Arial, sans-serif">
+<circle cx="120" cy="120" r="116" fill="#14123A"></circle>
+<circle cx="120" cy="120" r="100" fill="none" stroke="#B9A6FF" stroke-width="2" stroke-dasharray="4 6"></circle>
+<circle cx="120" cy="120" r="78" fill="#6A45F0"></circle>
+<text x="120" y="112" text-anchor="middle" fill="#FFFFFF" font-size="36" font-weight="700">PSPO</text>
+<text x="120" y="150" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="700">I</text>
+<text x="120" y="176" text-anchor="middle" fill="#E9E3FF" font-size="10" letter-spacing="2">PRODUCT OWNER</text>
+</svg>
